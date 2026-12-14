@@ -18,8 +18,8 @@ btn_1.onclick = function(){
   else if(document.getElementById("input_1").value == ' ' || document.getElementById("input_2").value == ' '){
     alert("Please Enter a Valid Input !!!");
   }
-  else if(isNaN(input_1.value) || isNaN(input_2.value)){
-    alert("!!!!Only Integers are Allowed");
+  else if(!Number.isInteger(Number(input_1.value)) || !Number.isInteger(Number(input_2.value))){
+    alert("Only whole numbers are allowed!");
   }
 else if(parseInt(input_1.value) <= 0 || parseInt(input_2.value) <= 0){
     alert("Only positive integers are allowed!");
