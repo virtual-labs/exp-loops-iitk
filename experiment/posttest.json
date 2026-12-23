@@ -8,7 +8,7 @@
 	},
 	"correctAnswer": "b"
 }, {
-	"question": "2.What will be the output of the following code?\nfor i in ''.join(reversed(list('virtual'))):\n\tprint(i, end= '')",
+	"question": "2.What will be the output of the following code?\nfor i in ''.join(reversed(list('virtual'))):\n\tprint(i, end= ' ')",
 	"answers": {
 		"a": "v i r t u a l",
 		"b": "Error",
